@@ -12,6 +12,6 @@ second, a emulator(citra, lime3ds or azahar)
 In your emulator, click files, then install a cia, then select the files, click ok, then click ok on the window that is 
 gonna pop up. Then, enjoy!
 
-#Edit
+# Edit
 
 This repo will son be migrated to google drive
