@@ -14,4 +14,4 @@ gonna pop up. Then, enjoy!
 
 # Edit
 
-This repo will son be migrated to google drive
+This repo will soon be migrated to google drive in the folder called "dumps" on new years day 
